@@ -1,0 +1,6 @@
+{
+  "name": "Venite University",
+  "description": "A modern responsive university portal for prospective students, featuring academic programmes, campus life, and details on our academic philosophy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
